@@ -1,1 +1,14 @@
+# Compiled executable
 calculator
+calci
+
+# C build files
+*.o
+*.out
+
+# VS Code settings
+.vscode/
+
+# Debug files
+*.dSYM/
+core
